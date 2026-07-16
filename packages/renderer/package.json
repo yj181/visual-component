@@ -1,0 +1,15 @@
+{
+  "name": "@vcl/renderer",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "vue": "^3.4.0"
+  },
+  "peerDependencies": {
+    "vue": ">=3.4.0"
+  }
+}

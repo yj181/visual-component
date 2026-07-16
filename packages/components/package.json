@@ -1,0 +1,13 @@
+{
+  "name": "@vcl/components",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "vue": "^3.4.0",
+    "@vcl/renderer": "workspace:*"
+  },
+  "peerDependencies": {
+    "vue": ">=3.4.0"
+  }
+}

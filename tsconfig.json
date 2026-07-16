@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "jsx": "preserve",
+    "importHelpers": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@vcl/renderer": ["packages/renderer/src"],
+      "@vcl/components": ["packages/components/src"],
+      "@vcl/designer": ["packages/designer/src"]
+    },
+    "lib": ["ES2020", "DOM", "DOM.Iterable"]
+  },
+  "include": ["packages/*/src/**/*.ts", "packages/*/src/**/*.vue", "playground/src/**/*.ts", "playground/src/**/*.vue"],
+  "exclude": ["node_modules"]
+}

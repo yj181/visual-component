@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ide__getDiagnostics",
+      "Bash(sed -E 's/\\(API_KEY=\\).+/\\\\1***REDACTED***/' .env)",
+      "Bash(sed -E 's/\\(API_KEY=\\).*/\\\\1（待填）/' .env.example)"
+    ]
+  }
+}

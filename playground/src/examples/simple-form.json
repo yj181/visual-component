@@ -1,0 +1,59 @@
+{
+  "id": "root",
+  "type": "VContainer",
+  "props": {
+    "direction": "column",
+    "gap": "16px",
+    "padding": "24px",
+    "justify": "center",
+    "align": "center"
+  },
+  "children": [
+    {
+      "id": "title",
+      "type": "VText",
+      "props": {
+        "text": "用户登录",
+        "tag": "h2",
+        "fontSize": "24px",
+        "color": "#303133"
+      }
+    },
+    {
+      "id": "form",
+      "type": "VForm",
+      "props": {
+        "labelWidth": "80px"
+      },
+      "children": [
+        {
+          "id": "username",
+          "type": "VInput",
+          "props": {
+            "label": "用户名",
+            "placeholder": "请输入用户名"
+          }
+        },
+        {
+          "id": "password",
+          "type": "VInput",
+          "props": {
+            "label": "密码",
+            "placeholder": "请输入密码",
+            "type": "password"
+          }
+        }
+      ]
+    },
+    {
+      "id": "btn",
+      "type": "VButton",
+      "props": {
+        "text": "登 录",
+        "type": "primary",
+        "size": "large",
+        "block": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "visual-component-lib",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm --filter playground dev",
+    "ai": "pnpm --filter @vcl/ai-server dev",
+    "build": "pnpm -r build"
+  }
+}

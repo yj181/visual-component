@@ -1,0 +1,12 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@vcl/renderer": ["../packages/renderer/src"],
+      "@vcl/components": ["../packages/components/src"],
+      "@vcl/designer": ["../packages/designer/src"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue"]
+}

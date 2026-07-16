@@ -1,0 +1,157 @@
+{
+  "id": "root",
+  "type": "VContainer",
+  "props": {
+    "direction": "column",
+    "gap": "20px",
+    "padding": "24px"
+  },
+  "children": [
+    {
+      "id": "header",
+      "type": "VText",
+      "props": {
+        "text": "用户管理",
+        "tag": "h1",
+        "fontSize": "28px",
+        "color": "#303133"
+      }
+    },
+    {
+      "id": "toolbar",
+      "type": "VContainer",
+      "props": {
+        "direction": "row",
+        "gap": "12px",
+        "justify": "flex-start",
+        "align": "center"
+      },
+      "children": [
+        {
+          "id": "search",
+          "type": "VInput",
+          "props": {
+            "placeholder": "搜索用户...",
+            "clearable": true
+          }
+        },
+        {
+          "id": "addBtn",
+          "type": "VButton",
+          "props": {
+            "text": "新增用户",
+            "type": "primary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "type": "VContainer",
+      "props": {
+        "direction": "column",
+        "gap": "8px"
+      },
+      "children": [
+        {
+          "id": "row1",
+          "type": "VContainer",
+          "props": {
+            "direction": "row",
+            "justify": "space-between",
+            "align": "center",
+            "padding": "12px",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "row1-info",
+              "type": "VText",
+              "props": {
+                "text": "张三 · zhangsan@example.com",
+                "fontSize": "14px"
+              }
+            },
+            {
+              "id": "row1-actions",
+              "type": "VContainer",
+              "props": {
+                "direction": "row",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "edit1",
+                  "type": "VButton",
+                  "props": {
+                    "text": "编辑",
+                    "type": "default",
+                    "size": "small"
+                  }
+                },
+                {
+                  "id": "del1",
+                  "type": "VButton",
+                  "props": {
+                    "text": "删除",
+                    "type": "danger",
+                    "size": "small"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "row2",
+          "type": "VContainer",
+          "props": {
+            "direction": "row",
+            "justify": "space-between",
+            "align": "center",
+            "padding": "12px",
+            "gap": "16px"
+          },
+          "children": [
+            {
+              "id": "row2-info",
+              "type": "VText",
+              "props": {
+                "text": "李四 · lisi@example.com",
+                "fontSize": "14px"
+              }
+            },
+            {
+              "id": "row2-actions",
+              "type": "VContainer",
+              "props": {
+                "direction": "row",
+                "gap": "8px"
+              },
+              "children": [
+                {
+                  "id": "edit2",
+                  "type": "VButton",
+                  "props": {
+                    "text": "编辑",
+                    "type": "default",
+                    "size": "small"
+                  }
+                },
+                {
+                  "id": "del2",
+                  "type": "VButton",
+                  "props": {
+                    "text": "删除",
+                    "type": "danger",
+                    "size": "small"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
